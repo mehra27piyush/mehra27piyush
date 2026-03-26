@@ -1,54 +1,79 @@
 <h1 align="center">Hi 👋, I'm Piyush Mehra</h1>
-<h3 align="center">Full Stack Developer | AI Explorer  | Building Real Projects</h3>
+<h3 align="center">Full Stack Developer | AI Explorer  | Building Real Projects</h3></h3>
 
+<p align="center">
+Focused on Web Development • JavaScript • Problem Solving
+</p>
+
+---
 
 ## 🚀 About Me
 
-- 💻 Passionate about building real-world web applications  
-- 🌱 Currently learning **JavaScript, C and Data Structures**  
-- 🛒 Built an **E-commerce Website** from scratch  
-- 📚 Working on my **120 Days DSA Journey**  
-- ⚡ Interested in scalable web development and problem solving  
+I am a developer focused on building real-world applications and improving problem-solving skills through consistent coding.
+
+- 🛒 Built an **E-commerce Website**
+- 📚 Currently working on **120 Days DSA Journey**
+- 💻 Strong in **HTML, CSS, JavaScript**
+- ⚡ Exploring backend & scalable systems
 
 ---
 
 ## 🛠 Tech Stack
 
-HTML • CSS • JavaScript  
-C • C++  
-Git • GitHub  
+<p align="left">
+<img src="https://skillicons.dev/icons?i=html,css,js,cpp,c,git,github" />
+</p>
 
 ---
 
 ## 📂 Featured Projects
 
-### 🛒 E-commerce Website (my-website)
-Responsive e-commerce website with product listing, UI design and basic shopping features using **HTML, CSS and JavaScript**
+### 🛒 E-commerce Website
+Responsive shopping website with product UI and structured layout  
+**Tech:** HTML, CSS, JavaScript  
 
 ---
 
 ### 🎬 Stream-Flix
-Movie streaming UI built with **HTML, CSS and JavaScript**
+Movie streaming UI clone with modern design  
+**Tech:** HTML, CSS, JavaScript  
 
 ---
 
-### 💳 C++ Banking System
-Console-based advanced banking system using **C++**
+### 💳 Banking System (C++)
+Console-based system with account management logic  
+**Tech:** C++  
 
 ---
 
-### 📚 SmartStudy Hub
-Coding notes and roadmap maker for developers
+### 📝 To-Do App
+Task manager using DOM manipulation  
+**Tech:** JavaScript  
 
 ---
 
-### 📝 To-Do List App
-Task management app using **JavaScript DOM manipulation**
+## 📊 GitHub Overview
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api?username=mehra27piyush&show_icons=true&theme=tokyonight&hide_border=true"/>
+</p>
+
+<p align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehra27piyush&layout=compact&theme=tokyonight&hide_border=true"/>
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## 🎯 Current Focus
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mehra27piyush&show_icons=true&theme=tokyonight)
+- Improving DSA & problem solving  
+- Building scalable web projects  
+- Learning backend development  
 
-![Top Languages](https://github-read
+---
+
+<p align="center">
+⭐ Consistency + Projects = Growth
+</p>
+
+
