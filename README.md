@@ -52,16 +52,6 @@ Task manager using DOM manipulation
 
 ---
 
-## 📊 GitHub Overview
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=mehra27piyush&show_icons=true&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mehra27piyush&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
 ---
 
 ## 🎯 Current Focus
